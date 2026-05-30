@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\components",
+    "\\src\\components\\Menu",
+    "\\src\\data",
+    "\\src\\pages",
+    "\\src\\pages\\Autorization",
+    "\\src\\pages\\Main",
+    "\\src\\pages\\RecipeInfo",
+    "\\src\\pages\\Registration"
+  ],
+  "SelectedNode": "\\src\\pages\\Autorization\\Auto.js",
+  "PreviewInSolutionExplorer": false
+}

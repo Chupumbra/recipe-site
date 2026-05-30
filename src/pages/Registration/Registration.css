@@ -1,0 +1,141 @@
+.reg-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('../../assets/images/background_enry.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: 'Rubik', sans-serif;
+    padding: 20px;
+}
+
+.reg_div {
+    background-color: #262626;
+    border-radius: 25px;
+    padding: 25px 40px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    border: 2px solid #FDA100;
+    text-align: center;
+}
+
+/* кнопка "Назад" */
+.reg-block1 {
+    position: relative;
+    top: -10px;
+    left: 200px;
+    margin-bottom: -5px;
+}
+
+/* Блок с основным контентом */
+.reg-block2 {
+    position: relative;
+}
+
+/* Ссылка "Назад" */
+.reg_div a:first-of-type {
+    display: inline-block;
+    text-decoration: none;
+    color: #FDA100;
+    font-size: 16px;
+    position: relative;
+}
+
+    .reg_div a:first-of-type:hover {
+        text-decoration: underline;
+    }
+
+/* Картинка "Назад"*/
+.back_img {
+    width: 35px;
+    height: auto;
+    vertical-align: middle;
+    margin-right: 8px;
+}
+
+/* Тултип */
+#tooltip {
+    position: absolute;
+    top: -35px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #333;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    white-space: nowrap;
+    z-index: 100;
+}
+
+/* Логотип */
+.logo_img {
+    width: 70px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.reg-block2 p:first-of-type {
+    color: #FDA100;
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    margin-top: 0;
+}
+
+/* Поля ввода */
+.reg-block2 input {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 10px 0;
+    background-color: #333;
+    border: 1px solid #FDA100;
+    border-radius: 10px;
+    color: #FDA100;
+    font-size: 16px;
+    font-family: 'Rubik', sans-serif;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+    .reg-block2 input:focus {
+        outline: none;
+        border-color: #ffcc44;
+        box-shadow: 0 0 5px rgba(253, 161, 0, 0.5);
+    }
+
+    .reg-block2 input::placeholder {
+        color: #888;
+        font-size: 14px;
+    }
+
+/* Кнопки */
+.reg-block2 button {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 10px 0;
+    background-color: #FDA100;
+    border: none;
+    border-radius: 10px;
+    color: #262626;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Rubik', sans-serif;
+}
+
+.entry-block2 button:hover {
+    background-color: #ffcc44;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(253, 161, 0, 0.3);
+}
+
+        .reg-block2 button:last-of-type:hover {
+            background-color: #ffcc44;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(253, 161, 0, 0.3);
+        }
